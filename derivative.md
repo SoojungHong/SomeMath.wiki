@@ -1,5 +1,9 @@
 some recap about high school level derivative 
 
+https://www.mathsisfun.com/calculus/derivatives-rules.html
+
+
+
 ![](https://i.stack.imgur.com/FA3w5.png)
 
 or use this page to calculate : 
