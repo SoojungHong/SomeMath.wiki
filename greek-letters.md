@@ -1,0 +1,1 @@
+![](https://www.omniglot.com/images/writing/classical_attic.gif)
