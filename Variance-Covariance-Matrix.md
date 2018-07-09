@@ -1,3 +1,20 @@
+### What is Variance?
+
+Variance measures how far a data set is spread out. The technical definition is “The average of the squared differences from the mean,” but all it really does is to give you a very general idea of the spread of your data. A value of zero means that there is no variability; All the numbers in the data set are the same. 
+
+example) 
+
+    The data set 12, 12, 12, 12, 12 has a var. of zero (the numbers are identical).
+    The data set 12, 12, 12, 12, 13 has a var. of 0.167; a small change in the numbers equals a very small var.
+    The data set 12, 12, 12, 12, 13,013 has a var. of 28171000; a large change in the numbers equals a very large number.
+
+
+### Covariance
+
+Covariance is a measure of how much two random variables vary together. It’s similar to variance, but where variance tells you how a single variable varies, co variance tells you how two variables vary together.
+ 
+![](http://www.statisticshowto.com/wp-content/uploads/2013/12/g-covariance.gif)
+
 ### What is Variance-Covariance Matrix?
 
 Reference : 
