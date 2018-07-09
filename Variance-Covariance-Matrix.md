@@ -7,8 +7,12 @@ A variance-covariance matrix is a square matrix that contains the variances and 
 For example, you create a variance-covariance matrix for three variables X, Y, and Z. In the following table, the variances are displayed in bold along the diagonal; the variance of X, Y, and Z are 2.0, 3.4, and 0.82 respectively. The covariance between X and Y is -0.86.
 
  	X 	Y 	Z
+
 X 	2.0 	-0.86 	-0.15
+
 Y 	-0.86 	3.4 	0.48
+
 Z 	-0.15 	0.48 	0.82
+
 
 
