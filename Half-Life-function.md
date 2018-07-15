@@ -1,0 +1,1 @@
+http://www.coolmath.com/algebra/17-exponentials-logarithms/13-radioactive-decay-decibel-levels-01
