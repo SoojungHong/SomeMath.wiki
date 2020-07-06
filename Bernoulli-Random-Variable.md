@@ -1,0 +1,3 @@
+Reference : https://web.stanford.edu/class/archive/cs/cs109/cs109.1178/lectureHandouts/070-bernoulli-binomial.pdf
+
+Bernoulli Random VariableABernoulli random variableis the simplest kind of random variable. It can take on two values,1 and 0. It takes on a 1 if an experiment with probabilitypresulted in success and a 0 otherwise.Some example uses include a coin flip, a random binary digit, whether a disk drive crashed, andwhether someone likes a Netflix movie
